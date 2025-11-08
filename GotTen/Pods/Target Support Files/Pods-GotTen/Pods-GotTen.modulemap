@@ -1,0 +1,6 @@
+framework module Pods_GotTen {
+  umbrella header "Pods-GotTen-umbrella.h"
+
+  export *
+  module * { export * }
+}
